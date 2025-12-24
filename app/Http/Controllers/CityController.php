@@ -8,8 +8,10 @@ class CityController extends Controller
 {
     // Our "In-Memory" Database
     private static $cities = [
-        ['id' => 1, 'name' => 'Tokyo', 'country' => 'Japan'],
-        ['id' => 2, 'name' => 'Paris', 'country' => 'France'],
+        ['id' => 1, 'name' => 'Addis Ababa', 'country' => 'Ethiopia'],
+        ['id' => 2, 'name' => 'Tokyo', 'country' => 'Japan'],
+        ['id' => 3, 'name' => 'Paris', 'country' => 'France'],
+       
     ];
 
     public function index()
